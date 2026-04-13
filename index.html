@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simulasi Edukasi Keamanan Siber</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="login-container">
+        <h2>Login To traveloka</h2>
+        <form onsubmit="event.preventDefault(); alert('Ini adalah simulasi edukasi. Tidak ada data yang dikirimkan.');">
+            <div class="input-group">
+                <input type="email" placeholder="Enter your email" required>
+            </div>
+            <div class="input-group">
+                <input type="password" placeholder="Enter your password" required>
+            </div>
+            <div class="form-actions">
+                <label class="remember-me">
+                    <input type="checkbox">
+                    <span>Remember me</span>
+                </label>
+                <a href="#" class="forgot-password">Forgot password?</a>
+            </div>
+            <button type="submit" class="login-btn">Log In</button>
+            <div class="register-link">
+                Don't have an account? <a href="#">Register</a>
+            </div>
+        </form>
+    </div>
+
+    <!-- Peringatan wajib edukasi keamanan cyber -->
+    <footer class="security-warning">
+        ⚠️ PERHATIAN: Halaman ini adalah simulasi edukasi keamanan cyber. Perhatikan URL sebelum memasukan data sensitive.
+    </footer>
+</body>
+</html>
